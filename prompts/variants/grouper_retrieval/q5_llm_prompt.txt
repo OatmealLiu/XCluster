@@ -1,0 +1,63 @@
+The following is a list of [__LEN__] categories of [__RULE__] and the number of occurences of each category in the given image dataset.
+
+[__INIT_CLUSTER_PAIRS__]
+
+I am a machine learning researcher trying to refine and harmonize these categories about the [__RULE__] of images, ensuring they match a consistent level of semantic granularity for grouping them. So that I can refine this list of categories to a high-quality label set for various machine learning models.
+
+Your job is to first understand the list of categories about the [__RULE__] of images and their occurences in the given image dataset. Then help me refine and harmonize this list of categories, by merging very similar concepts and aligning them to a consistent level of semantic granularity. Please respond the refined list of categories (separated by bullet points "*"), where each element in this list represents a [__RULE__].
+
+
+Example 1, given the input list of 6 categories of Actions:
+* clapping: 15
+* drinking beverage: 6
+* drinking wine: 8
+* applauding": 20
+* playing guitar: 19
+* waving hands: 27
+
+where categories "clapping", "drinking beverage", "drinking wine", "applauding", "playing guitar", and "waving hands" appeared 15, 6, 8, 20, 19, and 27 times in the data, respectively. The ideal refined results would be:
+* drinking
+* applauding
+* playing guitar
+* waving hands
+
+
+Example 2, given the input list of 7 categories of Location:
+* gym: 8
+* climbing wall: 3
+* climbing gym: 3
+* forest: 4
+* lakeside: 12
+* home office: 6
+* government office: 16
+
+where categories "gym", "climbing wall", "climbing gym", ""forest", "lakeside", "home office", and "government office" appeared 8, 3, 3, 4, 12, 6, and 16 times in the data, respectively. The ideal refined results would be:
+* sports facility
+* natural environment
+* office
+
+
+Example 3, given the input list of 8 categories of Mood:
+* focused and tranquil: 9
+* youthful energy and creativity: 11
+* focused and tranquil: 9
+* cozy and relaxed: 8
+* relaxed and casual: 13
+* joyful, casual: 12
+* joyful and energetic: 26
+* energetic and playful: 16
+
+where categories "focused and tranquil", "youthful energy and creativity", "focused and tranquil", "cozy and relaxed", "relaxed and casual", "joyful, casual", "joyful and energetic", and "energetic and playful" appeared 9, 11, 9, 8, 13, 12, 26, and 16 times in the data, respectively. The ideal refined results would be:
+* focused
+* energetic
+* relaxed
+* joyful and playful
+
+
+Do not include what are merged together and their occurences in your response. The refined category should be informative. Results like "physical activities" is overly-general and not informative. Here are examples of bad outputs and their corrections:
+* INCORRECT: "indoor climbing facility (31) - this merges "indoor climbing gym," "indoor climbing facility," and related surroundings." CORRECTED: "climbing facility"
+* INCORRECT: "indoor recreational facility (combining \"indoor climbing facility\", \"indoor hallway\", \"indoor residential space\", \"indoor living space\")" CORRECTED: "recreational facility"
+* INCORRECT: "entertainment venue (merging \"live music event\", \"restaurant\", \"live performance stage\", \"promotional event\")" CORRECTED: "entertainment venue"
+* INCORRECT: "physical activities (including jumping, performing acrobatic tricks, dancing, skateboarding)" CORRECTED: "jumping", "dancing", "skateboarding"
+
+Again, your job is to first understand the list of categories about the [__RULE__] of images and their occurences in the given image dataset. Then help me refine and harmonize this list of categories, by merging very similar concepts and aligning them to a consistent level of semantic granularity. Please respond the refined list of categories (names only, separated by bullet points "*"), where each element in this list represents a [__RULE__]. Your response:

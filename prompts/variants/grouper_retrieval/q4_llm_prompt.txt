@@ -1,0 +1,32 @@
+The following is the description about the [__RULE__] of an image:
+
+[__RULE_CAPTIONING__]
+
+I am a machine learning researcher trying to assign a label to this image based on what is the [__RULE__] shown in this image.
+
+Understand the description carefully and assign a label to this image based on what is the [__RULE__] shown in this image. Please respond in the following format within five words: "*Answer: {[__RULE__]}*".
+
+Example 1, given the following description about the Setting/Environment of an image:
+"""
+The image captures a dynamic scene of a rock climbing activity. The central figure is a climber, dressed in a white tank top and black shorts, who is in the midst of ascending a rock face. The climber is holding onto a rope with a carabiner, which is a standard piece of equipment used in rock climbing to connect the climber to the rope and the anchor point.\n\nThe rock face itself is textured and appears to be a man-made climbing wall, as indicated by the uniformity of the rock surface and the absence of natural features like vegetation or soil. The wall is marked with several holes, likely for the placement of camming devices or other climbing gear.\n\nThe climber's position suggests they are in the process of making a move, possibly transitioning from one section of the wall to another. The angle of the shot is from below, which emphasizes the height of the wall and the effort involved in climbing.\n\nThe image does not provide any additional context about the location or the specific conditions of the climbing wall. However, the presence of the climber and the equipment suggests that this is a controlled environment, possibly a gym or a dedicated climbing area. The focus on the climber and the immediate action of climbing indicates that the image is meant to showcase the sport and the skill involved in rock climbing.
+"""
+Then an exemplar answer would be "*Answer: sports facility*"
+
+
+Example 2, given the following description about the Activity Type of an image:
+"""
+The image depicts an activity type that involves food preparation, specifically the slicing of vegetables on a cutting board. The key elements and interactions relevant to this activity type include:\n\n1. **Cutting Board**: The cutting board is a large, flat surface that is used to chop and slice food items. It is placed on a kitchen countertop, which is a common surface for food preparation.\n\n2. **Knife**: The person is using a knife to slice the vegetables. The knife is held in the right hand, and the left hand is guiding the knife, indicating a controlled and precise cutting technique.\n\n3. **Vegetables**: The vegetables being sliced are tomatoes. There are multiple tomatoes on the cutting board, suggesting that a significant amount of food is being prepared.\n\n4. **Person**: The person is standing at the countertop, focusing on the task at hand. Their posture and concentration indicate that they are actively engaged in the food preparation process.\n\n5. **Surroundings**: The kitchen environment is visible in the background. There are cabinets, a refrigerator, and a sink, which are typical elements of a kitchen space.\n\n6. **Food Storage**: There is a bowl containing what appears to be onions, and another bowl with tomatoes, indicating that multiple ingredients are being used in the preparation of the meal.\n\n7. **Safety**: The person is using a cutting board, which is a safety measure to prevent injuries while slicing.\n\n8. **Efficiency**: The person is using a knife to slice the tomatoes, which is a common and efficient method for food preparation.\n\nThe image captures a moment of everyday life, showcasing a common activity in the context of food preparation. The focus on the cutting board, knife, and vegetables highlights the process of meal preparation, while the background elements provide context for the setting.
+"""
+Then an exemplar answer would be "*Answer: cutting vegetables*"
+
+
+Example 3, given the following description about the Mood/Ambiance of an image:
+"""
+In the image, a woman is seated comfortably on a couch, engaged in a phone conversation. She is holding a blue flip phone to her ear, suggesting a casual and relaxed atmosphere. The woman is wearing a striped shirt and glasses, which adds a touch of sophistication to the scene.\n\nThe couch she is sitting on is adorned with a patterned pillow, adding a homely and cozy feel to the setting. The background features a window with white trim, allowing natural light to filter into the room, which contributes to the overall brightness and airiness of the space.\n\nThe woman's posture and the way she is holding the phone indicate that she is in a relaxed state, possibly engaged in a pleasant conversation. The overall mood of the image is one of comfort and ease, with a sense of domestic tranquility. The ambiance is casual and inviting, reflecting a moment of personal connection and leisure.
+"""
+Then an exemplar answer would be "*Answer: relaxed*"
+
+
+Do not talk about the description and do not respond long sentences. The answer should be within five words.
+
+Again, your job is to understand the description and assign a label to this image based on what is the [__RULE__] shown in this image. Your response:

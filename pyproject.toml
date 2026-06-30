@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xcluster"
+version = "1.0.0"
+description = "X-Cluster: Open-ended Semantic Multiple Clustering of unstructured image collections via natural language"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "X-Cluster Authors" }]
+keywords = ["clustering", "multiple-clustering", "vision-language", "open-ended", "MLLM", "LLM"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Runtime dependencies for the main caption-based pipeline (Proposer + Grouper + evaluation).
+# NOTE: the OpenAI CLIP package is installed separately (see README / requirements.txt):
+#   pip install git+https://github.com/openai/CLIP.git
+dependencies = [
+    "torch==2.1.2",
+    "torchvision==0.16.2",
+    "transformers==4.37.2",
+    "tokenizers==0.15.1",
+    "sentencepiece==0.1.99",
+    "accelerate==0.21.0",
+    "einops==0.6.1",
+    "einops-exts==0.0.4",
+    "timm==0.6.13",
+    "open_clip_torch",
+    "numpy",
+    "scipy",
+    "scikit-learn==1.2.2",
+    "Pillow",
+    "ftfy",
+    "regex",
+    "sentence-transformers",
+    "openai",
+    "huggingface_hub",
+    "tenacity",
+    "tqdm",
+    "shortuuid",
+    "termcolor",
+    "wandb",
+]
+
+[project.optional-dependencies]
+# Alternative grouper backends / quantized or LoRA LLaVA loading
+quantization = ["bitsandbytes", "peft"]
+# Tag-based proposer/grouper (RAM++ open-vocabulary tagger)
+tagging = ["opencv-python"]
+# Application 1: T2I-bias image generation (Stable Diffusion / SDXL / DALL-E)
+generation = ["diffusers"]
+# Applications analysis scripts
+analysis = ["pandas", "matplotlib", "seaborn"]
+# Extra dataset utilities (WaterBirds via WILDS, COCO tools, FAISS, NLTK)
+datasets-extra = ["wilds", "pycocotools", "faiss-cpu", "nltk"]
+build = ["build", "twine"]
+
+[project.urls]
+"Homepage" = "https://oatmealliu.github.io/xcluster.html"
+"Paper" = "https://arxiv.org/abs/2410.05217"
+
+[project.scripts]
+xcluster = "xcluster.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["xcluster*", "applications*"]
+exclude = ["data*", "outputs*", "models*", "wandb*", "prompts*", "configs*", "docs*"]

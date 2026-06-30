@@ -1,0 +1,12 @@
+I am a machine learning researcher working with a set of images. I aim to cluster this set of images based on the various clustering criteria present within them. Below is a preliminary list of clustering criteria that I've discovered to group these images:
+
+[__INIT_RULES__]
+
+My goal is to refine this list by merging similar criteria and rephrasing them using more precise and informative terms. This will help create a set of distinct, optimized clustering criteria.
+
+Your task is to first review and understand the initial list of clustering criteria provided. Then, assist me in refining this list by:
+
+* Merging similar criteria.
+* Expressing each criterion more clearly and informatively.
+
+Please respond with the cleaned and optimized list of clustering criteria, formatted as bullet points (using "*"). Your response:

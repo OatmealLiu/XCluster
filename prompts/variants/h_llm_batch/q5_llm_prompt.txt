@@ -1,0 +1,20 @@
+You will be provided with an initial list of [__RULE__] categories. These categories might not be at the same semantic granularity level. For example, category 1 could be "cutting vegetables," while category 2 is simply "cutting." In this case, category 1 is more specific than category 2.
+
+Your job is to generate a three-level class hierarchy (class taxonomy, where the first level contains more abstract/general coarse-grained classes, the third level contains more specific fine-grained classes, and the second level contains intermediate mid-grianed classes) of [__RULE__] based on the provided list of [__RULE__] categories. Follow these steps to generate the hierarchy.
+
+Step 1 - Understand the provided initial list of [__RULE__] categories. The following three-level class hierarchy generation steps are all based on the provided intial list.
+
+Step 2 - Generate a list of abstract/general [__RULE__] categories as the first level of the class hierarchy, coverring all the concepts present in the initial list.
+
+Step 3 - Generate a list of mid-grained [__RULE__] categories as the second level of the class hierarchy, in which the mid-grained categories are the subcategories of the categories in the first level. The categories in the second-level are more specific than the first level but should still cover/reflect all the concepts present in the initial list.
+
+Step 4 - Generate a list of more specific fine-grained [__RULE__] categories as the third level of the class hierarchy, in which the categories should reflect more specific [__RULE__] concepts that you can infer from the initial list. The categories in the third-level are subcategories of the second-level.
+
+Step 5 - Output the generated three-level class hierarchy as a JSON object where the keys are the level numbers and the values are a flat list of generated categories at each level, structured like:
+{
+"level 1": ["categories"],
+"level 2": ["categories"],
+"level 3": ["categories"]
+}
+
+Please only output the JSON object in your response and simply use a flat list to store the generated categories at each level.

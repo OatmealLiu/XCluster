@@ -1,0 +1,21 @@
+The following is the description about the [__RULE__] of an image:
+
+[__RULE_CAPTIONING__]
+
+I am a machine learning researcher trying to assign a label to this image based on what is the [__RULE__] shown in this image.
+
+Understand the description carefully and assign a label to this image based on what is the [__RULE__] shown in this image. Please respond in the following format within five words: "*Answer: {[__RULE__]}*".
+
+For example, given the following description about the Location of an image:
+"""
+In the image, two young women are riding camels in the desert. They are sitting on the camels, which are carrying them
+across the sandy terrain. The women are wearing shorts and sandals, and they appear to be enjoying their ride. The
+camels are walking in the desert, and the background features a sandy landscape with some vegetation. This scene
+captures a moment of adventure and exploration in the desert, as the women experience the unique and exotic environment
+on the back of these animals.
+"""
+Then an exemplar answer would be "*Answer: Desert*"
+
+Do not talk about the description and do not respond long sentences. The answer should be within five words and should not be too specific.
+
+Again, your job is to understand the description and assign a label to this image based on what is the [__RULE__] shown in this image. Your response:

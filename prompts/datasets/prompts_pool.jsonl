@@ -1,0 +1,33 @@
+{"question_id": 0, "sense":"general", "text":"Describe this image in detail."}
+{"question_id": 1, "sense":"general", "text":"Describe this image in detail to help me group similar images."}
+{"question_id": 2, "sense":"general", "text":"Characterize the image using a well-detailed description."}
+{"question_id": 3, "sense":"color", "text":"Analyze the image and describe the dominant and secondary colors present. Note any recurring color patterns or themes."}
+{"question_id": 4, "sense":"subject matter", "text":"Identify the main subject or theme of this image. Describe the key elements that contribute to this theme, including any notable objects, entities, or features."}
+{"question_id": 5, "sense":"location and setting", "text":"Describe the setting or location depicted in this image. Include details such as indoor/outdoor, type of environment (natural, urban, facility), and any identifiable landmarks or geographic features."}
+{"question_id": 6, "sense":"time", "text":"Estimate the time period or era represented in this image. Look for clues in clothing styles, architecture, technology, or natural elements that might indicate a specific season or time of day."}
+{"question_id": 7, "sense":"event or activity", "text":"Identify any events or activities taking place in this image. Describe the participants, actions, and context of the event or activity, noting any objects or details that are central to understanding it."}
+{"question_id": 8, "sense":"style or genre", "text":"Describe the artistic style or genre of this image. Note any characteristics that align it with specific art movements, photography styles, or visual genres, such as the use of color, line, form, or composition."}
+{"question_id": 9, "sense":"texture and patterns", "text":"Examine the textures, material, and patterns visible in this image. Describe the types of material (metal, chessboard, etc.), textures (smooth, rough, etc.), and patterns (geometric, naturalistic, etc.), including where they appear and their effect on the image."}
+{"question_id": 10, "sense":"mood or emotion", "text":"Describe the mood or emotion conveyed by this image. Consider color, composition, and subject matter in your analysis. How do these elements work together to evoke a specific feeling?"}
+{"question_id": 11, "sense":"composition and perspective", "text":"Analyze the composition and perspective of this image. Describe the layout of elements, use of perspective (e.g., bird's-eye view, worm’s-eye view), and how these choices affect the viewer's perception of the image."}
+{"question_id": 12, "sense":"cultural or historical significance", "text":"Discuss any cultural, historical, or social themes present in this image. Include details that point to specific cultural or historical contexts, symbols, or references."}
+{"question_id": 13, "sense":"technical aspects", "text":"Detail the technical aspects of this image, such as the type of camera or technique used, lighting conditions, and any post-processing effects that are evident. How do these technical choices impact the image's overall appearance and mood?"}
+{"question_id": 14, "sense":"purpose or usage", "text":"Speculate on the intended purpose or usage of this image. Is it commercial, educational, artistic, journalistic? Describe any elements that suggest its intended audience or use."}
+{"question_id": 15, "sense":"social media and content platforms", "text":"Describe the setting and activity captured in this image, noting any social or cultural cues."}
+{"question_id": 16, "sense":"social media and content platforms", "text":"Identify the mood or emotion conveyed through the visual elements of this image."}
+{"question_id": 17, "sense":"digital asset management", "text":"Describe the main subjects and themes present in this image, including any notable objects or symbols."}
+{"question_id": 18, "sense":"digital asset management", "text":"Identify any text, labels, or logos in this image and their potential relevance to the content or context."}
+{"question_id": 19, "sense":"e-commerce and retail", "text":"Analyze this product image and describe its visual features, including color, shape, and texture."}
+{"question_id": 20, "sense":"e-commerce and retail", "text":"Identify the type of product and suggest possible categories it belongs to based on its appearance and design."}
+{"question_id": 21, "sense":"art and cultural studies", "text":"Describe the artistic style, period, and subject matter depicted in this artwork."}
+{"question_id": 22, "sense":"art and cultural studies", "text":"Identify any cultural or historical symbols and their significance within this image."}
+{"question_id": 23, "sense":"urban planning and real estate", "text":"Describe the architectural style and urban context depicted in this image, including any identifiable landmarks or features."}
+{"question_id": 24, "sense":"urban planning and real estate", "text":"Analyze the spatial organization and design elements visible in this real estate image."}
+{"question_id": 25, "sense":"environmental and geological studies", "text":"Describe the natural landscape, including any distinct geological formations or biodiversity elements captured in this image."}
+{"question_id": 26, "sense":"environmental and geological studies", "text":"Identify signs of environmental change or land use patterns evident in this image."}
+{"question_id": 27, "sense":"security and surveillance", "text":"Describe any unusual activities or behaviors captured in this surveillance image."}
+{"question_id": 28, "sense":"security and surveillance", "text":"Identify the number of individuals and any distinct features or objects that might be relevant to security analysis."}
+{"question_id": 29, "sense":"educational resources", "text":"Identify and describe the educational content or concepts illustrated in this image."}
+{"question_id": 30, "sense":"educational resources", "text":"Analyze this image for visual elements that could explain a scientific principle or historical event."}
+{"question_id": 31, "sense":"healthcare and medical imaging", "text":"Describe any notable features or patterns visible in this medical image that could indicate a specific condition or diagnosis."}
+{"question_id": 32, "sense":"healthcare and medical imaging", "text":"Identify the type of medical imaging technique used and any visible anatomical landmarks."}

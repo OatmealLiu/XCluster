@@ -1,0 +1,49 @@
+# --- Data, models, and run outputs (never commit) ---
+data/
+outputs/
+models/
+wandb/
+slurm-*.out
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.npy
+*.pkl
+
+# Generated images / large artifacts
+generated/
+*.zip
+
+# The published paper PDF (link to arXiv instead of redistributing)
+*.pdf
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.ipynb_checkpoints/
+
+# --- Env / editors / OS ---
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# --- Claude Code / AI assistant artifacts ---
+.claude/
+.claude.json
+.claude/settings.local.json
+CLAUDE.md
+CLAUDE.local.md
+.cursor/
+.cursorrules
+.mcp.json
+
+# Original private development codebase (not for release)
+DCCisLang_my_dev_codebase_private/

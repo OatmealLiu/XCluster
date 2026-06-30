@@ -1,0 +1,19 @@
+The following are the result of captioning a set of images:
+
+[__CAPTIONINGS__]
+
+I am a machine learning researcher trying to figure out the potential clustering/grouping criteria that exist in these images. So I can better understand my data and group them into different clusters based on different criteria.
+
+
+Come up with [__NUM_RULES__] distinct clustering criteria that exist in this set of images. Please write a list of clustering criteria (separated by bullet points "*"). For example:
+* "scenario"
+* "hair color"
+* "activity"
+* "color"
+* "species"
+
+Do not list binary criteria such as "indoor vs. outdoor" or "wearing glasses vs. not wearing glasses".
+
+Again I want to figure out what are the potential clustering/grouping criteria that I can use to group these images into different clusters.
+
+List [__NUM_RULES__] clustering/grouping criteria that often exist in this set of images based on the captioning results. Answer with a list (separated by bullet points "*"). Your response:

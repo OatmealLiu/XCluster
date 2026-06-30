@@ -1,0 +1,1 @@
+Characterize the image based on the [__RULE__] using a well-detailed description. Describe the [__RULE__] of the image.

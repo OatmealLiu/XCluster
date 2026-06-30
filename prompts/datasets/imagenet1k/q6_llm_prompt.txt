@@ -1,0 +1,27 @@
+The following is the description about the main object of an image:
+
+[__RULE_CAPTIONING__]
+
+And the following is the predefined list of [__LEN__] main object categories:
+[__CLUSTER_NAMES__]
+
+
+I am a machine learning researcher trying to assign a label to this image based on the category of the main object present in this image. Your job is to assess the image description and select the most suitable category from the predefined list. You must pick one category as your answer from the predefined category list I provided above and reply the answer with the format "*ANSWER*". In cases where none of the predefined categories accurately fits the image, please choose the category that most closely matches it.
+
+Example, given the description about the main object of an image:
+"""
+The image shows a body of water with a mesh net partially submerged. Inside the net, there are two fish. The fish are large, with a dark coloration, and they appear to be swimming or floating within the net. The water outside the net is murky, suggesting a natural or unfiltered environment. The net itself has a pattern of small holes, typical of fishing nets designed to catch fish. There are no visible texts or brands in the image. The style of the image is a straightforward, unedited photograph with a focus on the fish and the net.
+"""
+
+and a predefined category list:
+* tench
+* goldfish
+* great white shark
+* tiger shark
+* hammerhead shark
+* electric ray
+
+The correct answer is "*tench*".
+
+
+Again, your job is to assess the image description and select the most suitable category from the predefined list. You must pick one category as your answer from the predefined category list I provided above and reply the answer with the format "*ANSWER*". In cases where none of the predefined categories accurately fits the image, please choose the category that most closely matches it. Your response:

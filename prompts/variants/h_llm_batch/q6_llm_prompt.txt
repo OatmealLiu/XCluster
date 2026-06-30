@@ -1,0 +1,6 @@
+You will receive a detailed description about the [__RULE__] of an image. Based on the content and details provided in the description, classify the image into one of the specified [__RULE__] categories listed below. Ensure that your classification adheres to the details mentioned in the image description. Respond with the classification result in the following format: "*category name*".
+
+Note: Select only one category from the list provided for your classification, and only respond with the selected category name in the following format: "*category name*".
+
+[__RULE__] categories:
+[__CLUSTER_NAMES__]

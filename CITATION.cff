@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Organizing Unstructured Image Collections using Natural Language"
+abstract: >-
+  X-Cluster (eXploratory Clustering) addresses Open-ended Semantic Multiple
+  Clustering (OpenSMC): automatically discovering multiple grouping criteria in
+  natural language from a large unlabeled image collection and grouping images
+  into interpretable semantic clusters under each criterion, without human priors.
+authors:
+  - family-names: Liu
+    given-names: Mingxuan
+  - family-names: Zhong
+    given-names: Zhun
+  - family-names: Li
+    given-names: Jun
+  - family-names: Franchi
+    given-names: Gianni
+  - family-names: Roy
+    given-names: Subhankar
+  - family-names: Ricci
+    given-names: Elisa
+identifiers:
+  - type: other
+    value: "arXiv:2410.05217"
+    description: arXiv preprint
+url: "https://oatmealliu.github.io/xcluster.html"
+repository-code: "https://github.com/OatmealLiu/xcluster"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Organizing Unstructured Image Collections using Natural Language"
+  year: 2024
+  journal: "arXiv preprint arXiv:2410.05217"
+  authors:
+    - family-names: Liu
+      given-names: Mingxuan
+    - family-names: Zhong
+      given-names: Zhun
+    - family-names: Li
+      given-names: Jun
+    - family-names: Franchi
+      given-names: Gianni
+    - family-names: Roy
+      given-names: Subhankar
+    - family-names: Ricci
+      given-names: Elisa

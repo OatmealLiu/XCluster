@@ -1,0 +1,38 @@
+The following is the description about the [__RULE__] of an image:
+
+[__RULE_CAPTIONING__]
+
+And the following is the predefined list of [__LEN__] categories of [__RULE__]:
+[__CLUSTER_NAMES__]
+
+
+I am a machine learning researcher trying to assign a label to this image based on its [__RULE__] category. Your job is to assess the image description and select the most suitable [__RULE__] category. You must pick one category as your answer from the predefined category list I provided above and reply the answer with the format "*ANSWER*". In cases where none of the predefined categories accurately fits the image, please choose the [__RULE__] category that most closely matches it.
+
+
+Example 1, given the description about the Action of an image:
+"""
+The image shows a person in mid-air, performing a kick. The individual appears to be a young girl with long dark hair. She is wearing a light blue t-shirt and blue jeans. Her right leg is extended upwards, with her foot pointed towards the ceiling. The background is a plain white wall, and there is a closed door visible in the lower left corner of the image. The style of the image is a candid, unposed photograph, capturing the action of the kick. There are no visible texts or logos in the image.
+"""
+and a predefined category list:
+* drinking
+* applauding
+* playing guitar
+* jumping
+
+The correct answer is "*jumping*".
+
+
+Example 2, given the description about the Mood of an image:
+"""
+The image shows a person performing on stage. The individual is holding a guitar and appears to be singing, as suggested by the microphone in front of them. They are wearing a black top and blue jeans, and their hair is styled in loose waves. The background is dimly lit, with red and purple lighting adding a dramatic effect. There are other musicians visible in the background, suggesting that this is a live band performance. The musicians are playing various instruments, including a drum set and additional percussion instruments. The image captures a moment of performance, with the focus on the central figure and their interaction with the audience.
+"""
+and a predefined category list:
+* joyful
+* relaxed
+* neutral
+* sad
+
+The correct answer is "*joyful*".
+
+
+Again, your job is to assess the image description and select the most suitable [__RULE__] category. You must pick one category as your answer from the predefined category list I provided above and reply the answer with the format "*ANSWER*". In cases where none of the predefined categories accurately fits the image, please choose the [__RULE__] category that most closely matches it. Your response:

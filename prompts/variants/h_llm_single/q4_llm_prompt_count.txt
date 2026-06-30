@@ -1,0 +1,16 @@
+You will receive a detailed description about the [__RULE__] of an image. Based on the content and details provided, your task is to categorize the [__RULE__] depicted in the image by assigning three labels, each reflecting the [__RULE__] at a different level of semantic granularity from abstract to specific.
+
+1. **Read the description carefully** to understand the key elements and the main [__RULE__] in the image.
+2. **Assign three labels based on the main [__RULE__] in the image:**
+*Label 1 (Most Abstract)
+*Label 2 (Mid Granularity)
+*Label 3 (Most Specific)
+
+**Format:** Respond with the three assigned labels in the following order and format:
+*Label 1: {YOUR ANSWER}
+*Label 2: {YOUR ANSWER}
+*Label 3: {YOUR ANSWER}
+
+Additional Guidelines:
+* Use words for numbers (e.g., one, two, or ten) instead of numerals (1, 2, or 10).
+* If your task involves assigning labels to the image based on the Object Counts in the image, provide the total count at the most specific granularity. For example, use "four objects" instead of detailing the position of the objects like "two objects in front and two objects behind".

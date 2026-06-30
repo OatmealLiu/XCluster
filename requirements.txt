@@ -1,0 +1,41 @@
+# Core runtime dependencies for X-Cluster (mirrors pyproject.toml [project.dependencies]).
+# Recommended: Python 3.10 in a fresh conda/venv environment.
+#
+#   pip install -e .
+# or
+#   pip install -r requirements.txt
+#
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.37.2
+tokenizers==0.15.1
+sentencepiece==0.1.99
+accelerate==0.21.0
+einops==0.6.1
+einops-exts==0.0.4
+timm==0.6.13
+open_clip_torch
+numpy
+scipy
+scikit-learn==1.2.2
+Pillow
+ftfy
+regex
+sentence-transformers
+openai
+huggingface_hub
+tenacity
+tqdm
+shortuuid
+termcolor
+wandb
+
+# OpenAI CLIP (used by the CLIP tagger / CLIP-based evaluation). Installed from source:
+git+https://github.com/openai/CLIP.git
+
+# --- Optional, install as needed (see pyproject.toml extras) ---
+# Quantized / LoRA LLaVA:        bitsandbytes  peft
+# Tag-based proposer (RAM++):    opencv-python
+# T2I-bias image generation:     diffusers
+# Analysis & plotting:           pandas  matplotlib  seaborn
+# Extra datasets:                wilds  pycocotools  faiss-cpu  nltk

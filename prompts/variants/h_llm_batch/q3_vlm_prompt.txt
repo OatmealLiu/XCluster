@@ -1,0 +1,1 @@
+Analyze the image focusing specifically on the [__RULE__]. Provide a detailed description of the [__RULE__] depicted in the image. Highlight key elements and interactions relevant to the [__RULE__] that enhance the understanding of the scene.
